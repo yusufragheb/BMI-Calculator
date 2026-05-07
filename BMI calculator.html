@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="author" content="yusuf ragheb , yasser hegazi , yehia gad , hossam farag , ahmed salah , osama sadaawy" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index , follow"/>
+    <meta name="description" content="BMI calculator" />
+    <meta name="keyword" content="BMI,bodymassindex,BMIcalculator,healthmesurecalc" />
+
+    <title>BMI calculator</title>
+    <link rel="icon"  type="image/png" href="logo.png">
+
+    <link rel="stylesheet" href="BMI.css">
+    <script src="BMI.js"></script>
+    <meta property="og:url" content=""https://BMIcalc.com>
+    <meta property="og:description" content="BMI calculator">
+    <meta property="og:title" content="BMI calculator">
+</head>
+<style>
+    body {
+    background-image: url('imageincalc.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: Arial, sans-serif;
+}
+</style>
+
+<body>
+    <form>
+        
+        <fieldset>
+            <legend>BMI calculator</legend>
+    <label for="weight">enter your weight: </label>
+    <input type="number" id="weight" name="" placeholder="weight in kilogram(kg)"  required><br><br>
+    <label for="height">enter your height: </label>
+    <input type="number" id="height" name="" placeholder="height in meter(m)" required><br><br>
+   <div id="buttons">
+    <button type="button" id="calculate" onclick="calculateBMI() , BMIcondition()">Calculate</button>
+    <button type="reset" id="reset" onclick="BMIreset()">Reset</button><br><br>
+   </div>
+    <label for="result">Your BMI is: </label>
+    <p id="result"></p>  
+<br>
+<hr size="2px" background-color="rgba(0, 0, 0, 0.65)">
+         <label for="condition"></label>
+         <p id="condition"></p>   
+    
+</fieldset>
+</form>
+<style>
+    body {
+      background-image: url('WhatsApp Image 2025-05-14 at 00.08.45_4ee5c98f.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+  </style>
+</body>
+</html>
+
+

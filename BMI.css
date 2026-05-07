@@ -1,0 +1,92 @@
+
+
+
+        fieldset {
+            background-color: rgba(255, 255, 255, 0.75);
+            border: 3px solid #333;
+            border-radius: 10px;
+            max-width: 400px;
+            margin: 100px auto;
+            padding: 30px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+
+        legend {
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+        }
+
+        input[type="email"],
+        input[type="password"],
+        input[type="number"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        input[type="submit"] {
+            background-color: #007BFF;
+            color: white;
+            padding: 12px;
+            width: 100%;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+
+        #result {
+            display:block;
+            scroll-margin-block-start: 20px;
+            font-size: 1.2em;
+            color: #1d14c7;
+            text-align: center;
+        }
+        #condition {
+            display:ruby-text-container;
+            margin-top: 20px;
+            font-size: 1.1em;
+            color: #e30a0a;
+            text-align: center;
+            font-weight: bold;
+            font-style: oblique;
+        }
+     #buttons {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        #buttons button {
+            background-color: #42c719;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1em;
+            cursor: pointer;
+            margin: 0 10px;
+        }
+
+        #buttons button:hover {
+            background-color: #430ad4;
+        }
