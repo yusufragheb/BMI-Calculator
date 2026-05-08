@@ -127,7 +127,7 @@ Possible improvements for the project:
 
 # 👨‍💻 Authors
 
-* Yusuf Ragheb
+* Yusuf Ragheb (team leader)
 * Yasser Hegazi
 * Yehia Gad
 * Hossam Farag
